@@ -2,10 +2,10 @@
   /* Мягкая палитра: оттенки синего и фиолетового */
   --bg-color: #f4f6fb;
   --surface-color: #ffffff;
-  --primary-purple: #7c5cfc;
-  --secondary-blue: #5c9cfc;
-  --text-main: #2d3748;
-  --text-muted: #718096;
+  --primary-purple: #fc5cc4;
+  --secondary-blue: #fc5cbc;
+  --text-main: #482d47;
+  --text-muted: #967190;
   
   font-family: 'Inter', system-ui, -apple-system, sans-serif;
   line-height: 1.5;
@@ -37,7 +37,7 @@ body {
   box-shadow: 0 20px 40px rgba(124, 92, 252, 0.08);
   text-align: center;
   
-  /* Начальное состояние для анимации */
+  /* начальное состояние для анимации */
   opacity: 0;
   transform: translateY(20px);
   animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
@@ -81,7 +81,7 @@ p {
 
 .btn:hover {
   transform: translateY(-2px);
-  box-shadow: 0 10px 20px rgba(124, 92, 252, 0.3);
+  box-shadow: 0 10px 20px rgba(252, 92, 188, 0.3);
 }
 
 .status-message {
@@ -92,7 +92,7 @@ p {
   font-weight: 500;
 }
 
-/* Адаптивность для мобильных устройств (Toggle Device Toolbar) */
+/* адаптивность для мобильных устройств*/
 @media (max-width: 600px) {
   .container {
     padding: 2rem 1.5rem;
@@ -105,7 +105,7 @@ p {
   }
 }
 
-/* Анимация появления */
+/* анимация появления */
 @keyframes fadeInUp {
   to {
     opacity: 1;

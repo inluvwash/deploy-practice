@@ -1,13 +1,12 @@
-// Импортируем стили (Vite сам их подхватит)
+// импортируем стили (Vite сам их подхватит)
 import './style.css';
 
-// Рендерим HTML внутрь div#app из index.html
+// рендерим HTML внутрь div#app из index.html
 document.querySelector('#app').innerHTML = `
   <main class="container">
-    <h1>Clinical Decision Support UI</h1>
+    <h1>Кошачий приют</h1>
     <p>Демонстрационный интерфейс для практики деплоя. Создан с использованием Vite, современных стандартов верстки и оптимизирован для публикации.</p>
     
-    <!-- Изображение с lazy loading и alt атрибутом (требование W3C из методички) -->
     <img 
       src="/meow1.webp" 
       alt="котёнок" 
@@ -20,18 +19,18 @@ document.querySelector('#app').innerHTML = `
   </main>
 `;
 
-// Интерактивность (JS без ошибок в Console)
+// интерактивность (JS без ошибок в Console)
 const btn = document.getElementById('actionBtn');
 const status = document.getElementById('status');
 
 if (btn && status) {
   btn.addEventListener('click', () => {
-    // Микро-анимация нажатия
+    // микро-анимация нажатия
     btn.style.transform = 'scale(0.95)';
     
     setTimeout(() => {
       btn.style.transform = 'scale(1)';
-      status.textContent = '✅ Система готова к деплою. Ошибок не обнаружено.';
+      status.textContent = ' система готова к деплою. ошибок нету.';
     }, 150);
   });
 }
