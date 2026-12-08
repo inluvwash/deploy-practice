@@ -5,7 +5,7 @@ import './style.css';
 document.querySelector('#app').innerHTML = `
   <main class="container">
     <h1>Кошачий приют</h1>
-    <p>Демонстрационный интерфейс для практики деплоя. Создан с использованием Vite, современных стандартов верстки и оптимизирован для публикации.</p>
+    <p>демонстрационный интерфейс для практики деплоя</p>
     
     <img 
       src="/meow1.webp" 
@@ -14,7 +14,7 @@ document.querySelector('#app').innerHTML = `
       class="demo-image"
     >
 
-    <button class="btn" id="actionBtn">Проверить систему</button>
+    <button class="btn" id="actionBtn">стать укотовителем</button>
     <div class="status-message" id="status"></div>
   </main>
 `;
