@@ -9,8 +9,8 @@ document.querySelector('#app').innerHTML = `
     
     <!-- Изображение с lazy loading и alt атрибутом (требование W3C из методички) -->
     <img 
-      src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800&q=80" 
-      alt="Абстрактное медицинское исследование данных и интерфейсы" 
+      src="/meow1.webp" 
+      alt="котёнок" 
       loading="lazy" 
       class="demo-image"
     >
